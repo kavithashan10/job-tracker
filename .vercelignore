@@ -1,0 +1,8 @@
+# Never upload private data or the local AI key
+data
+.env
+.env*.local
+node_modules
+.next
+.claude
+start.bat
